@@ -1,0 +1,103 @@
+/* ===== FULL SCREEN BACKGROUND ===== */
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== LOGIN CARD ===== */
+.login-box {
+  width: 360px;
+  padding: 45px 40px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.45);
+  display: flex;
+  flex-direction: column;
+  color: #ffffff;
+}
+
+.login-box h2 {
+  margin-bottom: 30px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+/* ===== INPUT STYLE ===== */
+.login-box input {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 1px solid transparent; /* Added for error border */
+  outline: none;
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  transition: 0.3s ease;
+  margin-bottom: 5px; /* Reduced to pull error closer */
+  box-sizing: border-box;
+}
+
+/* Apply this when an error is present */
+.login-box input.input-error {
+  border-color: #ff6b6b;
+  background: rgba(255, 107, 107, 0.1);
+}
+
+.login-box input:focus {
+  background: rgba(255, 255, 255, 0.18);
+  box-shadow: 0 0 0 2px #00c6ff;
+}
+
+/* ===== PASSWORD WRAPPER ===== */
+.password-wrapper {
+  position: relative;
+  width: 100%;
+  margin-top: 10px; /* Spacing from the previous error or input */
+}
+
+.toggle-password {
+  position: absolute;
+  right: 16px;
+  top: 22px; /* Adjusted based on input height */
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 14px;
+  color: #00c6ff;
+  font-weight: 500;
+  user-select: none;
+}
+
+/* ===== ERROR MESSAGE ===== */
+.error {
+  font-size: 12px;
+  color: #ff6b6b;
+  margin: 0 0 10px 4px; /* Top, Right, Bottom, Left */
+  text-align: left;
+  display: block;
+}
+
+/* ===== LOGIN BUTTON ===== */
+.login-box button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  color: white;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  transition: 0.3s ease;
+  margin-top: 20px;
+}
+
+.login-box button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0, 114, 255, 0.4);
+}

@@ -1,0 +1,227 @@
+/* ===== GLOBAL ===== */
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #ffffff;   /* ✅ Removed grey */
+  color: #333;
+}
+
+/* ===== PAGE WRAPPER (CENTER EVERYTHING) ===== */
+
+.page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+  height: calc(100vh - 60px);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* ===== FORM SECTION ===== */
+
+.expense-form {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.expense-form input,
+.expense-form select {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  flex: 1;
+  min-width: 150px;
+  transition: 0.3s ease;
+}
+
+.expense-form input:focus,
+.expense-form select:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.expense-form button {
+  padding: 12px 25px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.expense-form button:hover {
+  background: #0056b3;
+}
+
+/* ===== TABLE SECTION ===== */
+
+.responsive-table {
+  margin-top: 30px;
+  overflow-x: auto;
+}
+
+.expense-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.expense-table thead {
+  flex-shrink: 0;
+  background-color: white;
+}
+
+.expense-table thead tr {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+  width: 100%;
+}
+
+.expense-table tbody {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.expense-table tbody tr {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+  width: 100%;
+  border-bottom: 1px solid #eee;
+}
+
+.expense-table th,
+.expense-table td {
+  padding: 14px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.expense-table th {
+  background: #f8f9fa;
+  font-weight: 600;
+  border-bottom: 2px solid #ddd;
+}
+
+.expense-table tbody tr:hover {
+  background: #f9fbff;
+}
+
+/* ===== DELETE BUTTON ===== */
+
+.delete-btn {
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.delete-btn:hover {
+  background: #d93636;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+@media (max-width: 768px) {
+
+  .expense-form {
+    flex-direction: column;
+  }
+
+  .expense-form input,
+  .expense-form select,
+  .expense-form button {
+    width: 100%;
+  }
+
+  .expense-table th,
+  .expense-table td {
+    font-size: 13px;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .page {
+    padding: 0 10px;
+  }
+
+  .expense-table th,
+  .expense-table td {
+    font-size: 12px;
+  }
+}
+
+/* ===== CENTER PAGE TITLES ===== */
+
+.page h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+
+/* ===== DATE FILTER ===== */
+
+.date-filter {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.date-filter input {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.date-filter button {
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: none;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+.date-filter button:hover {
+  background: #0056b3;
+}
+
+/* ===== CLEAN CHART CARD ===== */
+
+.chart-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* Remove any default recharts grey */
+.recharts-wrapper,
+.recharts-surface {
+  background: transparent !important;
+}

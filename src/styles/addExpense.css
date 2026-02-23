@@ -1,0 +1,93 @@
+/* ===== CENTER THE WHOLE PAGE ===== */
+
+.page-container {
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+/* ===== CARD WIDTH SAME AS ALL EXPENSES ===== */
+
+.card {
+  width: 100%;
+  max-width: 850px;   /* same centered width */
+}
+
+/* ===== CENTER TITLE ===== */
+
+.page-title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 30px;
+}
+
+/* ===== FORM STYLE ===== */
+
+.expense-form {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+}
+
+/* INPUTS */
+
+.expense-form input,
+.expense-form select {
+  flex: 1;
+  min-width: 200px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* BUTTON */
+
+.expense-form button {
+  padding: 10px 22px;
+  background: #1e88e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  align-self: center;
+  transition: 0.3s ease;
+}
+
+.expense-form button:hover {
+  background: #1565c0;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .expense-form {
+    flex-direction: column;
+  }
+
+  .expense-form button {
+    width: 100%;
+  }
+}
+
+/* ===== ERROR MESSAGE ===== */
+.error-message {
+  background-color: #ffebee;
+  color: #c62828;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 14px;
+  border: 1px solid #ef9a9a;
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

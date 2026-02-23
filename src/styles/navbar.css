@@ -1,0 +1,60 @@
+/* ===== NAVBAR CONTAINER ===== */
+.navbar {
+  background: #000;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ===== LEFT SIDE LINKS ===== */
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+/* ===== DEFAULT LINK STYLE ===== */
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  padding-bottom: 4px; 
+  /* FIX: Using 'transparent' prevents default white lines from showing */
+  border-bottom: 2px solid transparent; 
+}
+
+/* ===== HOVER EFFECT ===== */
+.nav-links a:hover {
+  color: #ffd700; /* Gold */
+}
+
+/* ===== ACTIVE LINK ===== */
+.nav-links a.active-link {
+  color: #ffd700;
+  border-bottom: 2px solid #ffd700; /* Shows only on the current page */
+}
+
+/* ===== RIGHT SIDE USER SECTION ===== */
+.nav-user {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  color: white;
+  font-weight: 500;
+}
+
+/* ===== LOGOUT BUTTON ===== */
+.nav-user .logout-btn {
+  background: #ff0000;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.nav-user .logout-btn:hover {
+  background: #cc0000;
+}
